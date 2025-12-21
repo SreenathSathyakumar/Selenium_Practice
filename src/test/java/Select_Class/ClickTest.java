@@ -8,7 +8,7 @@ import org.openqa.selenium.chrome.ChromeDriver;
 import org.openqa.selenium.interactions.Actions;
 import org.testng.annotations.Test;
 
-public class Click {
+public class ClickTest {
 	@Test
 public void Clicks() {
 	ChromeDriver driver =new ChromeDriver();
